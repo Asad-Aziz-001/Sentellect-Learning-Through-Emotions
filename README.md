@@ -852,7 +852,7 @@ Response: 200 OK
 <a href="https://github.com/zaraasif">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
-<a href="https://linkedin.com/in/zaraasif">
+<a href="https://www.linkedin.com/in/zara-asif-2a2aa4308/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
 </a><br><br>
 <details>
